@@ -1,0 +1,43 @@
+{
+	"info": {
+		"_postman_id": "ab6a3a2d-9aa3-4d89-9114-4d81a2aee406",
+		"name": "Tugas 1",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49292590",
+		"_collection_link": "https://kevinbrilian-2327240054-4085110.postman.co/workspace/KEVIN-BRILIAN-2327240054's-Work~185a8a22-3dce-4e0c-8981-b5522684477b/collection/49292590-ab6a3a2d-9aa3-4d89-9114-4d81a2aee406?action=share&source=collection_link&creator=49292590"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
